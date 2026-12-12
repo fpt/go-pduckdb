@@ -1,4 +1,4 @@
-FROM golang:1.27.4 AS builder
+FROM golang:1.27.5 AS builder
 
 # Add build arguments for architecture
 ARG GOARCH=amd64
